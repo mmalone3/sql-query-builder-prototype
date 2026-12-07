@@ -1,12 +1,11 @@
-<img width="561" height="232" alt="image" src="https://github.com/user-attachments/assets/2cc6b292-1a42-4fd6-a43e-0527a688e414" />
-<img width="898" height="88" alt="image" src="https://github.com/user-attachments/assets/85dff456-c0f2-4e3b-a3db-d774a5bdc919" />
-
-
 # Type-safe SQL query builder
 
 A TypeScript prototype for building parameterized PostgreSQL-style SELECT
 queries. Its schema types drive table and column completion and infer the
 selected row shape.
+
+<img width="561" height="232" alt="image" src="https://github.com/user-attachments/assets/2cc6b292-1a42-4fd6-a43e-0527a688e414" />
+<img width="898" height="88" alt="image" src="https://github.com/user-attachments/assets/85dff456-c0f2-4e3b-a3db-d774a5bdc919" />
 
 ## Setup
 
